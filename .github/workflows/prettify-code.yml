@@ -6,6 +6,9 @@ on:
 
 permissions: {}
 
+permissions:
+   contents: read
+
 jobs:
   prettier:
     permissions:

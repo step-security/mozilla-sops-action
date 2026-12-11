@@ -9,6 +9,9 @@ on:
 
 permissions: {}
 
+permissions:
+   contents: read
+
 jobs:
   build:
     permissions:

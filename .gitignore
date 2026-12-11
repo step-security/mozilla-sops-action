@@ -97,8 +97,18 @@ Thumbs.db
 # Ignore built ts files
 __tests__/runner/*
 
+<<<<<<< fbd1c37c1cdeba060d6aa16ae5b1fc4018a93c33
 lib
 .idea/
+=======
+# Local reference material (setup-helm copy used as the rewrite basis)
+/tmp
+
+# Claude Code local settings (shared skills under .claude/skills are committed)
+/.claude/*
+!/.claude/skills/
+
+>>>>>>> 6e4a53067997974f89e64f0205574be1b805f25e
 
 # TypeScript output staged for rollup
 /build

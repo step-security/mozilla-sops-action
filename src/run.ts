@@ -7,7 +7,7 @@ import * as core from '@actions/core'
 import axios, {isAxiosError} from 'axios'
 
 const sopsToolName = 'sops'
-export const stableSopsVersion = 'v3.13.1'
+export const stableSopsVersion = 'v3.13.3'
 const sopsLatestReleaseURL =
    'https://api.github.com/repos/getsops/sops/releases/latest'
 

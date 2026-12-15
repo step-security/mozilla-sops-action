@@ -1,10 +1,11 @@
 {
-   "name": "mozilla-sops-action",
-   "version": "2.1.2",
+   "name": "@step-security/mozilla-sops-action",
+   "version": "2.1.3",
    "private": true,
    "type": "module",
    "description": "GitHub Action to install a specific version of the SOPS binary",
    "author": "step-security",
+   "publisher": "step-security",
    "license": "MIT",
    "repository": {
       "type": "git",
@@ -13,7 +14,7 @@
    "dependencies": {
       "@actions/core": "^3.0.1",
       "@actions/tool-cache": "^4.0.0",
-      "axios": "^1.20.0"
+      "axios": "^1.22.0"
    },
    "main": "dist/index.js",
    "scripts": {
@@ -34,5 +35,13 @@
       "prettier": "^3.9.9",
       "rollup": "^4.64.0",
       "typescript": "^7.0.2"
+   },
+   "homepage": "https://github.com/step-security/mozilla-sops-action#readme",
+   "bugs": {
+      "url": "https://github.com/step-security/mozilla-sops-action/issues"
+   },
+   "engines": {
+      "node": ">=24",
+      "npm": ">=11"
    }
 }
